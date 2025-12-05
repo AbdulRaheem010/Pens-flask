@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENS 🖊️ - Submit Your Poem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="assets/logo.png" alt="PENS Logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="submit.html">Submit Poem</a>
+            <a href="#" onclick="toggleDarkMode()">🌓 Dark Mode</a>
+        </nav>
+    </header>
+
+    <section>
+        <form id="poemForm">
+            <h2 style="text-align:center; margin-bottom:20px;">Submit Your Poem</h2>
+
+            <label for="author">Author Name</label>
+            <input type="text" id="author" name="author" placeholder="Your Name" required>
+
+            <label for="title">Poem Title</label>
+            <input type="text" id="title" name="title" placeholder="Title of Your Poem" required>
+
+            <label for="poem">Your Poem</label>
+            <textarea id="poem" name="poem" rows="8" placeholder="Write your poem here..." required></textarea>
+
+            <label for="image">Optional Image</label>
+            <input type="file" id="image" name="image" accept="image/*">
+
+            <button type="submit" class="btn">Submit Poem</button>
+        </form>
+    </section>
+
+    <footer id="footer">
+        &copy; 2025 PENS 🖊️ Community. All Rights Reserved.
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple form submission alert (you can replace this with backend logic)
+        const poemForm = document.getElementById('poemForm');
+        poemForm.addEventListener('submit', function(e){
+            e.preventDefault();
+            alert('Thank you! Your poem has been submitted.');
+            poemForm.reset();
+        });
+    </script>
+</body>
+</html>
